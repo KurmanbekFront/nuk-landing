@@ -133,6 +133,10 @@
     if (header && !header.contains(e.target)) setMenu(false);
   });
 
+  window.addEventListener('resize', function () {
+    if (window.innerWidth > 960 && isMenuOpen()) setMenu(false);
+  });
+
   /* ============================================================
      Контакты из конфигурации
      ============================================================ */
