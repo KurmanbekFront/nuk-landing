@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NUK — разработчик ИИ-автоматизаций | Боты, интеграции, ИИ-ассистенты</title>
+  <meta name="description" content="NUK — разработчик ИИ-автоматизаций: ИИ-ассистенты, Telegram- и WhatsApp-боты, интеграции сервисов, парсинг данных и CRM-автоматизация под ключ.">
+  <meta name="theme-color" content="#0B1F3A">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NUK — разработчик ИИ-автоматизаций">
+  <meta property="og:description" content="ИИ-ассистенты, боты и интеграции под ключ — автоматизирую рутину, чтобы вы занимались бизнесом.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Перейти к содержанию</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#hero" class="logo" aria-label="NUK">NUK<span class="logo__dot">.</span></a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация" data-i18n-aria="nav.aria">
+        <ul class="nav__list">
+          <li><a href="#services" class="nav__link" data-i18n="nav.services">Услуги</a></li>
+          <li><a href="#cases" class="nav__link" data-i18n="nav.cases">Кейсы</a></li>
+          <li><a href="#process" class="nav__link" data-i18n="nav.process">Процесс</a></li>
+          <li><a href="#faq" class="nav__link" data-i18n="nav.faq">FAQ</a></li>
+          <li><a href="#contacts" class="nav__link" data-i18n="nav.contacts">Контакты</a></li>
+        </ul>
+        <a href="#contacts" class="btn btn--primary nav__cta" data-i18n="nav.cta">Обсудить задачу</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang" role="group" aria-label="Язык сайта" data-i18n-aria="lang.aria">
+          <button type="button" class="lang__btn" data-lang="ru" aria-pressed="true">RU</button>
+          <button type="button" class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="#contacts" class="btn btn--primary btn--sm header__cta" data-i18n="nav.cta">Обсудить задачу</a>
+        <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню" data-i18n-aria="nav.menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="badge-pill">
+            <span class="badge-pill__dot" aria-hidden="true"></span>
+            <span data-i18n="hero.badge">Открыт к новым проектам</span>
+          </span>
+          <h1 class="hero__title" data-i18n-html="hero.title">Автоматизирую рутину с помощью <span class="grad">ИИ</span></h1>
+          <p class="hero__lead" data-i18n="hero.lead">ИИ-ассистенты, боты и интеграции под ключ — превращаю ручные процессы в надёжные автоматизированные системы, которые экономят ваше время и деньги.</p>
+          <div class="hero__cta">
+            <a href="#contacts" class="btn btn--primary btn--lg" data-i18n="hero.ctaPrimary">Обсудить задачу</a>
+            <a href="#cases" class="btn btn--outline btn--lg" data-i18n="hero.ctaSecondary">Смотреть кейсы</a>
+          </div>
+          <ul class="hero__stats">
+            <li>
+              <strong class="hero__stat-num" data-i18n="hero.stat1.num">5+</strong>
+              <span class="hero__stat-label" data-i18n="hero.stat1.label">лет в разработке</span>
+            </li>
+            <li>
+              <strong class="hero__stat-num" data-i18n="hero.stat2.num">40+</strong>
+              <span class="hero__stat-label" data-i18n="hero.stat2.label">проектов запущено</span>
+            </li>
+            <li>
+              <strong class="hero__stat-num" data-i18n="hero.stat3.num">10 000+</strong>
+              <span class="hero__stat-label" data-i18n="hero.stat3.label">часов рутины автоматизировано</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="flow-card">
+            <div class="flow-card__head">
+              <span class="flow-card__title" data-i18n="flow.title">Как это работает</span>
+              <span class="flow-card__status">
+                <span class="pulse"></span>
+                <span data-i18n="flow.status">автоматизация активна</span>
+              </span>
+            </div>
+            <ol class="flow">
+              <li class="flow__step">
+                <span class="flow__icon flow__icon--blue">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 3 10.5l6 2.5 2.5 6L21 3z"/><path d="m9 13 5-4"/></svg>
+                </span>
+                <div class="flow__body">
+                  <strong data-i18n="flow.1.title">Заявка из Telegram</strong>
+                  <span data-i18n="flow.1.meta">Новый лид · только что</span>
+                </div>
+              </li>
+              <li class="flow__step">
+                <span class="flow__icon flow__icon--cyan">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c.6 3.9 3.1 6.4 7 7-3.9.6-6.4 3.1-7 7-.6-3.9-3.1-6.4-7-7 3.9-.6 6.4-3.1 7-7z"/><path d="M19 16.5c.25 1.6 1.15 2.5 2.75 2.75-1.6.25-2.5 1.15-2.75 2.75-.25-1.6-1.15-2.5-2.75-2.75 1.6-.25 2.5-1.15 2.75-2.75z"/></svg>
+                </span>
+                <div class="flow__body">
+                  <strong data-i18n="flow.2.title">ИИ-агент обрабатывает</strong>
+                  <span data-i18n="flow.2.meta">Ответ и квалификация · 3 сек</span>
+                </div>
+              </li>
+              <li class="flow__step">
+                <span class="flow__icon flow__icon--green">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                </span>
+                <div class="flow__body">
+                  <strong data-i18n="flow.3.title">Сделка в CRM</strong>
+                  <span data-i18n="flow.3.meta">Задача менеджеру · готово</span>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="kicker" data-i18n="services.kicker">Услуги</span>
+          <h2 class="section__title" data-i18n="services.title">Что я автоматизирую</h2>
+          <p class="section__subtitle" data-i18n="services.subtitle">Беру на себя рутинные процессы и превращаю их в надёжные ИИ-решения.</p>
+        </div>
+
+        <div class="services__grid">
+          <article class="card service reveal">
+            <span class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v3"/><rect x="4" y="5" width="16" height="13" rx="4"/><circle cx="9" cy="11.5" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="11.5" r="1" fill="currentColor" stroke="none"/><path d="M9.5 15h5M9 18v3M15 18v3"/></svg>
+            </span>
+            <h3 class="card__title" data-i18n="services.1.title">ИИ-ассистенты и чат-боты</h3>
+            <p class="card__text" data-i18n="services.1.desc">Отвечают на вопросы клиентов, обрабатывают заявки и работают с вашей базой знаний и документами на базе GPT и других LLM.</p>
+            <div class="tags"><span class="tag">GPT</span><span class="tag">LLM</span><span class="tag">RAG</span></div>
+          </article>
+
+          <article class="card service reveal">
+            <span class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 3 10.5l6 2.5 2.5 6L21 3z"/><path d="m9 13 5-4"/></svg>
+            </span>
+            <h3 class="card__title" data-i18n="services.2.title">Telegram и WhatsApp боты</h3>
+            <p class="card__text" data-i18n="services.2.desc">Боты для продаж, записи, оплат и уведомлений — с понятным интерфейсом и интеграцией с вашими сервисами.</p>
+            <div class="tags"><span class="tag">Telegram</span><span class="tag">WhatsApp</span><span class="tag">Bot API</span></div>
+          </article>
+
+          <article class="card service reveal">
+            <span class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="19" cy="18" r="2.2"/><path d="m7.1 11.1 9.8-4.2M7.1 12.9l9.8 4.2"/></svg>
+            </span>
+            <h3 class="card__title" data-i18n="services.3.title">Интеграции и автоматизация</h3>
+            <p class="card__text" data-i18n="services.3.desc">Связываю CRM, таблицы, мессенджеры и платёжные системы в единые сценарии без ручного копирования данных.</p>
+            <div class="tags"><span class="tag">n8n</span><span class="tag">Make</span><span class="tag">REST API</span></div>
+          </article>
+
+          <article class="card service reveal">
+            <span class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg>
+            </span>
+            <h3 class="card__title" data-i18n="services.4.title">Парсинг и обработка данных</h3>
+            <p class="card__text" data-i18n="services.4.desc">Собираю данные с сайтов и маркетплейсов, чищу, обогащаю и передаю в удобном для работы виде.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">API</span><span class="tag">Excel</span></div>
+          </article>
+
+          <article class="card service reveal">
+            <span class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16l-6 7v5l-4 2v-7L4 5z"/></svg>
+            </span>
+            <h3 class="card__title" data-i18n="services.5.title">CRM и лидогенерация</h3>
+            <p class="card__text" data-i18n="services.5.desc">Настраиваю воронки, автоматические сделки и отчёты, чтобы ни одна заявка не терялась.</p>
+            <div class="tags"><span class="tag">amoCRM</span><span class="tag">Bitrix24</span><span class="tag">CRM</span></div>
+          </article>
+
+          <article class="card service reveal">
+            <span class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h4"/></svg>
+            </span>
+            <h3 class="card__title" data-i18n="services.6.title">Аудит и консультации</h3>
+            <p class="card__text" data-i18n="services.6.desc">Разбираю ваши процессы, нахожу, что автоматизировать в первую очередь, и предлагаю план внедрения.</p>
+            <div class="tags"><span class="tag">Audit</span><span class="tag">Roadmap</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CASES ================= -->
+    <section class="section section--alt" id="cases">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="kicker" data-i18n="cases.kicker">Кейсы</span>
+          <h2 class="section__title" data-i18n="cases.title">Проекты, которые уже работают</h2>
+          <p class="section__subtitle" data-i18n="cases.subtitle">Несколько примеров автоматизации: от поддержки клиентов до отчётности.</p>
+        </div>
+
+        <div class="cases__grid">
+          <article class="card case reveal">
+            <span class="case__badge" data-i18n="cases.1.badge">Поддержка клиентов</span>
+            <h3 class="case__title" data-i18n="cases.1.title">ИИ-ассистент для службы поддержки</h3>
+            <dl class="case__rows">
+              <div><dt data-i18n="cases.task">Задача</dt><dd data-i18n="cases.1.task">Операторы тратили до 70% времени на типовые вопросы и теряли клиентов в часы пик.</dd></div>
+              <div><dt data-i18n="cases.solution">Решение</dt><dd data-i18n="cases.1.solution">Внедрён ИИ-ассистент на базе LLM с базой знаний компании и передачей сложных диалогов оператору.</dd></div>
+            </dl>
+            <div class="case__result">
+              <span class="case__result-label" data-i18n="cases.result">Результат</span>
+              <strong class="case__result-value" data-i18n="cases.1.result">−60% нагрузки на поддержку</strong>
+            </div>
+            <div class="tags"><span class="tag">GPT</span><span class="tag">RAG</span><span class="tag">Telegram</span></div>
+          </article>
+
+          <article class="card case reveal">
+            <span class="case__badge" data-i18n="cases.2.badge">Продажи</span>
+            <h3 class="case__title" data-i18n="cases.2.title">Telegram-бот для записи и оплат</h3>
+            <dl class="case__rows">
+              <div><dt data-i18n="cases.task">Задача</dt><dd data-i18n="cases.2.task">Запись на услуги велась вручную в переписке, клиенты часто отменяли визиты.</dd></div>
+              <div><dt data-i18n="cases.solution">Решение</dt><dd data-i18n="cases.2.solution">Бот с расписанием, напоминаниями и онлайн-оплатой, синхронизированный с CRM и календарём.</dd></div>
+            </dl>
+            <div class="case__result">
+              <span class="case__result-label" data-i18n="cases.result">Результат</span>
+              <strong class="case__result-value" data-i18n="cases.2.result">×2 записей без участия администратора</strong>
+            </div>
+            <div class="tags"><span class="tag">Telegram Bot API</span><span class="tag">CRM</span><span class="tag">Payments</span></div>
+          </article>
+
+          <article class="card case reveal">
+            <span class="case__badge" data-i18n="cases.3.badge">Отчётность</span>
+            <h3 class="case__title" data-i18n="cases.3.title">Автоматизация отчётов и интеграций</h3>
+            <dl class="case__rows">
+              <div><dt data-i18n="cases.task">Задача</dt><dd data-i18n="cases.3.task">Каждую неделю менеджеры вручную сводили данные из CRM, таблиц и рекламных кабинетов.</dd></div>
+              <div><dt data-i18n="cases.solution">Решение</dt><dd data-i18n="cases.3.solution">n8n-сценарий собирает данные из API, формирует дашборд и присылает отчёт в мессенджер.</dd></div>
+            </dl>
+            <div class="case__result">
+              <span class="case__result-label" data-i18n="cases.result">Результат</span>
+              <strong class="case__result-value" data-i18n="cases.3.result">−12 часов ручной работы в неделю</strong>
+            </div>
+            <div class="tags"><span class="tag">n8n</span><span class="tag">API</span><span class="tag">Google Sheets</span></div>
+          </article>
+
+          <article class="card case reveal">
+            <span class="case__badge" data-i18n="cases.4.badge">Лиды</span>
+            <h3 class="case__title" data-i18n="cases.4.title">Парсинг и ИИ-квалификация лидов</h3>
+            <dl class="case__rows">
+              <div><dt data-i18n="cases.task">Задача</dt><dd data-i18n="cases.4.task">Менеджеры вручную искали контакты потенциальных клиентов и проверяли их релевантность.</dd></div>
+              <div><dt data-i18n="cases.solution">Решение</dt><dd data-i18n="cases.4.solution">Парсер собирает компании по фильтрам, ИИ оценивает релевантность и формирует персональные сообщения.</dd></div>
+            </dl>
+            <div class="case__result">
+              <span class="case__result-label" data-i18n="cases.result">Результат</span>
+              <strong class="case__result-value" data-i18n="cases.4.result">В 3 раза больше обработанных лидов</strong>
+            </div>
+            <div class="tags"><span class="tag">Python</span><span class="tag">LLM</span><span class="tag">CRM</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROCESS ================= -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="kicker" data-i18n="process.kicker">Процесс</span>
+          <h2 class="section__title" data-i18n="process.title">Как мы будем работать</h2>
+          <p class="section__subtitle" data-i18n="process.subtitle">Прозрачные этапы — вы всегда понимаете, что происходит и когда будет результат.</p>
+        </div>
+
+        <ol class="process">
+          <li class="process__step reveal">
+            <span class="process__num">01</span>
+            <h3 class="process__title" data-i18n="process.1.title">Бесплатная консультация</h3>
+            <p class="process__text" data-i18n="process.1.desc">Обсуждаем задачу, процессы и цели. Я предлагаю идею решения и предварительную оценку.</p>
+          </li>
+          <li class="process__step reveal">
+            <span class="process__num">02</span>
+            <h3 class="process__title" data-i18n="process.2.title">Анализ и прототип</h3>
+            <p class="process__text" data-i18n="process.2.desc">Изучаю детали, продумываю архитектуру и показываю прототип, чтобы согласовать результат до разработки.</p>
+          </li>
+          <li class="process__step reveal">
+            <span class="process__num">03</span>
+            <h3 class="process__title" data-i18n="process.3.title">Разработка</h3>
+            <p class="process__text" data-i18n="process.3.desc">Собираю решение, подключаю нужные сервисы и регулярно показываю прогресс.</p>
+          </li>
+          <li class="process__step reveal">
+            <span class="process__num">04</span>
+            <h3 class="process__title" data-i18n="process.4.title">Тестирование и запуск</h3>
+            <p class="process__text" data-i18n="process.4.desc">Проверяю сценарии на реальных данных, запускаю в работу и обучаю команду.</p>
+          </li>
+          <li class="process__step reveal">
+            <span class="process__num">05</span>
+            <h3 class="process__title" data-i18n="process.5.title">Поддержка и развитие</h3>
+            <p class="process__text" data-i18n="process.5.desc">Сопровождаю проект после запуска, дорабатываю и помогаю развивать автоматизацию.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section section--alt" id="faq">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="kicker" data-i18n="faq.kicker">FAQ</span>
+          <h2 class="section__title" data-i18n="faq.title">Частые вопросы</h2>
+        </div>
+
+        <div class="faq">
+          <details class="faq__item reveal" name="faq">
+            <summary class="faq__q">
+              <span data-i18n="faq.1.q">Сколько времени занимает разработка?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq__a"><p data-i18n="faq.1.a">Зависит от сложности: простой бот — от 3–5 дней, интеграции и ИИ-ассистенты — обычно от 1–3 недель. Точные сроки называю после обсуждения задачи.</p></div>
+          </details>
+          <details class="faq__item reveal" name="faq">
+            <summary class="faq__q">
+              <span data-i18n="faq.2.q">Сколько стоит автоматизация?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq__a"><p data-i18n="faq.2.a">Стоимость зависит от объёма работ. После короткого брифа вы получаете прозрачную смету без скрытых платежей — вы платите за результат, а не за часы.</p></div>
+          </details>
+          <details class="faq__item reveal" name="faq">
+            <summary class="faq__q">
+              <span data-i18n="faq.3.q">Что нужно от меня для старта?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq__a"><p data-i18n="faq.3.a">Описание задачи и процессов, доступы к сервисам, с которыми нужно интегрироваться, и примеры данных. Всё остальное — моя работа.</p></div>
+          </details>
+          <details class="faq__item reveal" name="faq">
+            <summary class="faq__q">
+              <span data-i18n="faq.4.q">Нужно ли мне разбираться в технологиях?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq__a"><p data-i18n="faq.4.a">Нет. Я говорю на понятном языке, объясняю, как работает решение, и передаю инструкции по использованию.</p></div>
+          </details>
+          <details class="faq__item reveal" name="faq">
+            <summary class="faq__q">
+              <span data-i18n="faq.5.q">Что с безопасностью данных?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq__a"><p data-i18n="faq.5.a">Использую официальные API, храню секреты в защищённом виде и настраиваю доступы так, чтобы данные оставались под вашим контролем.</p></div>
+          </details>
+          <details class="faq__item reveal" name="faq">
+            <summary class="faq__q">
+              <span data-i18n="faq.6.q">Работаете с готовыми сервисами или пишете с нуля?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq__a"><p data-i18n="faq.6.a">И то, и другое. Где-то достаточно n8n и готовых интеграций, а где-то нужна кастомная разработка на Python и LLM — выбираю оптимальный вариант под задачу и бюджет.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACTS ================= -->
+    <section class="section" id="contacts">
+      <div class="container">
+        <div class="contacts__grid">
+          <div class="contacts__info reveal">
+            <span class="kicker" data-i18n="contacts.kicker">Контакты</span>
+            <h2 class="section__title" data-i18n="contacts.title">Расскажите о вашей задаче</h2>
+            <p class="section__subtitle" data-i18n="contacts.subtitle">Отвечу в течение рабочего дня и предложу, как автоматизировать процесс.</p>
+
+            <ul class="contacts__list">
+              <li>
+                <a class="contact-card" href="https://t.me/nuk_ai" target="_blank" rel="noopener noreferrer" data-contact-link="telegram">
+                  <span class="contact-card__icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 3 10.5l6 2.5 2.5 6L21 3z"/><path d="m9 13 5-4"/></svg>
+                  </span>
+                  <span class="contact-card__body">
+                    <span class="contact-card__label" data-i18n="contacts.telegram.label">Telegram</span>
+                    <span class="contact-card__value" data-contact-value="telegram">@nuk_ai</span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a class="contact-card" href="mailto:hello@nuk-ai.dev" data-contact-link="email">
+                  <span class="contact-card__icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                  </span>
+                  <span class="contact-card__body">
+                    <span class="contact-card__label" data-i18n="contacts.email.label">Email</span>
+                    <span class="contact-card__value" data-contact-value="email">hello@nuk-ai.dev</span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a class="contact-card" href="https://wa.me/79000000000" target="_blank" rel="noopener noreferrer" data-contact-link="whatsapp">
+                  <span class="contact-card__icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L4 20l1.2-4.2A8.5 8.5 0 1 1 21 11.5z"/><path d="M9 9.2c.4 2.9 2.9 5.4 5.8 5.8l1.3-1.3 2 .8-.8 2c-4.7 0-9.8-5.1-9.8-9.8l2-.8.8 2L9 9.2z"/></svg>
+                  </span>
+                  <span class="contact-card__body">
+                    <span class="contact-card__label" data-i18n="contacts.whatsapp.label">WhatsApp</span>
+                    <span class="contact-card__value" data-contact-value="whatsapp">+7 900 000-00-00</span>
+                  </span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="form-card reveal">
+            <h3 class="form-card__title" data-i18n="form.title">Опишите задачу</h3>
+            <p class="form-card__subtitle" data-i18n="form.subtitle">Заполните форму — сообщение откроется в выбранном мессенджере или почте.</p>
+
+            <form class="form" id="contact-form" novalidate>
+              <div class="field">
+                <label for="name" data-i18n="form.name">Ваше имя</label>
+                <input type="text" id="name" name="name" autocomplete="name" placeholder="Например, Анна" data-i18n-placeholder="form.namePh" aria-describedby="name-error">
+                <span class="field__error" id="name-error" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="contact" data-i18n="form.contact">Контакт для связи</label>
+                <input type="text" id="contact" name="contact" autocomplete="email" placeholder="Telegram, email или телефон" data-i18n-placeholder="form.contactPh" aria-describedby="contact-error">
+                <span class="field__error" id="contact-error" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="message" data-i18n="form.message">Задача</label>
+                <textarea id="message" name="message" rows="4" placeholder="Коротко опишите, что нужно автоматизировать…" data-i18n-placeholder="form.messagePh" aria-describedby="message-error"></textarea>
+                <span class="field__error" id="message-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form__actions">
+                <button type="button" class="btn btn--primary" data-send="telegram" data-i18n="form.sendTg">Отправить в Telegram</button>
+                <button type="button" class="btn btn--soft" data-send="whatsapp" data-i18n="form.sendWa">Отправить в WhatsApp</button>
+                <button type="button" class="btn btn--soft" data-send="email" data-i18n="form.sendEmail">Отправить на Email</button>
+                <button type="button" class="btn btn--ghost" data-send="copy" data-i18n="form.copy">Скопировать текст</button>
+              </div>
+              <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#hero" class="logo logo--light" aria-label="NUK">NUK<span class="logo__dot">.</span></a>
+        <span class="footer__tagline" data-i18n="footer.tagline">ИИ-автоматизация под ключ</span>
+      </div>
+      <p class="footer__copy">© <span id="year">2026</span> NUK. <span data-i18n="footer.rights">Все права защищены.</span></p>
+      <a href="#hero" class="footer__top" data-i18n="footer.top">Наверх</a>
+    </div>
+  </footer>
+</body>
+</html>
